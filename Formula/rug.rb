@@ -3,7 +3,6 @@
 class Rug < Formula
   desc "Terraform/OpenTofu multiplexer: run commands across many root modules"
   homepage "https://github.com/terrabyteian/rug"
-  version "0.14.0"
 
   on_macos do
     # Only Apple Silicon is built; there is no Intel Mac archive.
