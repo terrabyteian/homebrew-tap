@@ -9,18 +9,18 @@ class Rug < Formula
     # Only Apple Silicon is built; there is no Intel Mac archive.
     depends_on arch: :arm64
 
-    url "https://github.com/terrabyteian/rug/releases/download/v0.17.2/rug-v0.17.2-darwin-arm64.tar.gz"
-    sha256 "eb343d77fc2c2a2b21a2fcc8ae93275af7e400e12d880e9ab74ac5219cb33bf4"
+    url "https://github.com/terrabyteian/rug/releases/download/v0.18.0/rug-v0.18.0-darwin-arm64.tar.gz"
+    sha256 "619c36e77d381dcc5d1dc4edebb1833d7c4eeacfee7895427f3c676f239848fd"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/terrabyteian/rug/releases/download/v0.17.2/rug-v0.17.2-linux-arm64.tar.gz"
-      sha256 "bda78e4d610004636da80c8bc45eaa780e4ce895cff2dd68809d16a655b54162"
+      url "https://github.com/terrabyteian/rug/releases/download/v0.18.0/rug-v0.18.0-linux-arm64.tar.gz"
+      sha256 "4317e3750c8fcc2d85fb15fb3dfd001332269a324159f00c37ba1926b9a72f26"
     end
     on_intel do
-      url "https://github.com/terrabyteian/rug/releases/download/v0.17.2/rug-v0.17.2-linux-x86_64.tar.gz"
-      sha256 "d99b951d7bf9c70899cba75598642a30d44fe9b98a4199101ef97e445630f82f"
+      url "https://github.com/terrabyteian/rug/releases/download/v0.18.0/rug-v0.18.0-linux-x86_64.tar.gz"
+      sha256 "848e53ba5fa0d607682028826e260c7f915c4cbbc6e3f6187ffc4247fcbc6957"
     end
   end
 
