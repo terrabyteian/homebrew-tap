@@ -1,9 +1,11 @@
 # terrabyteian/homebrew-tap
 
-Homebrew formulae for [rug](https://github.com/terrabyteian/rug).
+Homebrew formulae for [rug](https://github.com/terrabyteian/rug) and
+[wut](https://github.com/terrabyteian/wut).
 
 ```sh
 brew install terrabyteian/tap/rug
+brew install terrabyteian/tap/wut
 ```
 
 Supported: macOS on Apple Silicon, Linux on x86_64 and arm64.
