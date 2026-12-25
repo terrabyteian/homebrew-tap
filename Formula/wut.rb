@@ -9,18 +9,18 @@ class Wut < Formula
     # Only Apple Silicon is built; there is no Intel Mac archive.
     depends_on arch: :arm64
 
-    url "https://github.com/terrabyteian/wut/releases/download/v0.2.1/wut-v0.2.1-darwin-arm64.tar.gz"
-    sha256 "a9dad462bca919d34d0e9c97159fb0b8c2de629909bcb301840040161183245b"
+    url "https://github.com/terrabyteian/wut/releases/download/v0.3.0/wut-v0.3.0-darwin-arm64.tar.gz"
+    sha256 "447b1ebca88f219dc20169bffa53fc96d49d2c2b5e78d9139ed806f430c4ba8f"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/terrabyteian/wut/releases/download/v0.2.1/wut-v0.2.1-linux-arm64.tar.gz"
-      sha256 "d31cadfce9c898699b490f740c3002c21f68e85853677825b719e0326d832895"
+      url "https://github.com/terrabyteian/wut/releases/download/v0.3.0/wut-v0.3.0-linux-arm64.tar.gz"
+      sha256 "eaccccb31f927c76ab3a10f85d48184355125a272792ca83e9f4558c42040137"
     end
     on_intel do
-      url "https://github.com/terrabyteian/wut/releases/download/v0.2.1/wut-v0.2.1-linux-x86_64.tar.gz"
-      sha256 "a188e06dca82f6235636bc498399364264194dbc058dad25a5f851650a8df99b"
+      url "https://github.com/terrabyteian/wut/releases/download/v0.3.0/wut-v0.3.0-linux-x86_64.tar.gz"
+      sha256 "271d3e5760d9160b8103f2843b6a6fa01ff5f264be1dbc4d5da024e6256bba19"
     end
   end
 
